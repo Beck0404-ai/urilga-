@@ -6,10 +6,11 @@ const wallEl = $('#wishes-carousel'), stageEl = $('#wishes-stage');
 const prevB = $('#wish-prev'), nextB = $('#wish-next'), dotsEl = $('#wishes-dots');
 const dialog = $('#wish-dialog'), viewer = $('#wish-viewer');
 if (!wallEl || !stageEl || !dialog || !viewer) return;
+const API = document.body.dataset.api || BASE;
 let wishes = [], curW = 0, timer = 0, onScreen = false, hover = false, swiped = false;
 const esc = (s) => { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; };
 const cardHTML = (w) => {
-const src = w.has_photo ? `${BASE}/api/wish/${w.id}/photo` : (w._localPhoto || '');
+const src = w.has_photo ? `${API}/api/wish/${w.id}/photo` : (w._localPhoto || '');
 return `<figure class="wish-card">${src ? `<img class="wish-card-img" src="${src}" alt="">` : ''}`
 + `<blockquote class="wish-card-msg"><span>${esc(w.message)}</span></blockquote>`
 + `<figcaption class="wish-card-name">${esc(w.name)}</figcaption>`
@@ -48,7 +49,7 @@ show(0);
 markLong();
 start();
 };
-fetch(`${BASE}/api/wishes`)
+fetch(`${API}/api/wishes`)
 .then((r) => r.json())
 .then((d) => { wishes = Array.isArray(d.wishes) ? d.wishes : []; render(); })
 .catch(() => { wishes = []; render(); });
@@ -366,7 +367,7 @@ spinner.hidden = false;
 try {
 const payload = { name, message };
 if (photoData) payload.photo = photoData;
-const r = await fetch(`${BASE}/api/wish`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+const r = await fetch(`${API}/api/wish`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
 if (r.ok) {
 const d = await r.json().catch(() => ({}));
 const cardData = { name, message, photoDataUrl: photoData };
