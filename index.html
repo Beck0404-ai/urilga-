@@ -1,307 +1,274 @@
 <!doctype html>
-<html lang="mn">
+<html lang="mn" class="is-gated">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0b1026">
-<title>Зам, Тээврийн хөгжлийн төв ТӨҮГ — Шинэ жилийн цэнгүүн 2027</title>
-<meta name="description" content="«Зам, Тээврийн хөгжлийн төв» ТӨҮГ-ын хамт олны Шинэ жилийн цэнгүүн · 2026.12.25, Баасан гараг, 18:00 · Blue Sky зочид буудал, 23 давхар">
-<meta property="og:title" content="Шинэ жилийн цэнгүүн 2027 — Зам, Тээврийн хөгжлийн төв ТӨҮГ">
-<meta property="og:description" content="2026.12.25 · 18:00 · Blue Sky зочид буудал, 23 давхар">
+<meta name="theme-color" content="#0c0805">
+<title>Байгууллагын шинэ жилийн цахим урилга · Зам, Тээврийн хөгжлийн төв ТӨҮГ — Шинэ жилийн цэнгүүн 2027</title>
+<meta name="description" content="«Зам, Тээврийн хөгжлийн төв» ТӨҮГ-ын хамт олны Шинэ жилийн цэнгүүний урилга · 2026.12.25, Баасан гараг, 18:00 · Blue Sky зочид буудал, 23 давхар">
+<meta property="og:title" content="Зам, Тээврийн хөгжлийн төв ТӨҮГ — Шинэ жилийн цэнгүүн 2027">
+<meta property="og:description" content="«Зам, Тээврийн хөгжлийн төв» ТӨҮГ-ын хамт олны Шинэ жилийн цэнгүүний урилга · 2026.12.25, Баасан гараг, 18:00 · Blue Sky зочид буудал, 23 давхар">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1026'/%3E%3Cpath d='M16 4l2.6 8.2H27l-6.8 5 2.6 8.2L16 20.4l-6.8 5 2.6-8.2-6.8-5h8.4z' fill='%23e8c473'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --ink:#0b1026; --ink2:#141b3d; --gold:#e8c473; --gold2:#b88a3a; --cream:#f6ecd6; --muted:#a9b0cf;
-  --serif:"Cormorant Garamond",Georgia,serif; --sans:Manrope,system-ui,sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--ink);color:var(--cream);font-family:var(--sans);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-body.locked{overflow:hidden}
-#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
-main{position:relative;z-index:2}
-.foil{background:linear-gradient(115deg,#fff4d2 0%,#e8c473 28%,#a8782c 52%,#f3d891 74%,#c39345 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
-@keyframes shine{to{background-position:-200% 0}}
-.kick{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:600}
-section{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:72px 24px;position:relative}
-.rv{opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s ease}
-.rv.on{opacity:1;transform:none}
-
-/* ---------- Gate (envelope) ---------- */
-#gate{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;
-  background:radial-gradient(ellipse at 50% 30%,#1c2552 0%,var(--ink) 70%);transition:opacity 1.1s ease,visibility 1.1s}
-#gate.gone{opacity:0;visibility:hidden}
-.env{position:relative;width:min(78vw,340px);aspect-ratio:1.45;cursor:pointer;perspective:900px;filter:drop-shadow(0 24px 40px rgba(0,0,0,.55))}
-.env-back{position:absolute;inset:0;border-radius:10px;background:linear-gradient(160deg,#f7edd5,#e5d3ad)}
-.env-flap{position:absolute;left:0;right:0;top:0;height:58%;transform-origin:top;transition:transform 1s cubic-bezier(.6,.1,.2,1);
-  background:linear-gradient(180deg,#efe0bd,#dcc79b);clip-path:polygon(0 0,100% 0,50% 100%);z-index:3}
-.env.open .env-flap{transform:rotateX(180deg)}
-.env-front{position:absolute;inset:0;border-radius:10px;z-index:2;background:linear-gradient(200deg,#f3e6c8,#e2cea4);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%)}
-.seal{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);z-index:4;width:66px;height:66px;border-radius:50%;
-  background:radial-gradient(circle at 35% 30%,#d8434b,#8e1620 70%);box-shadow:0 3px 8px rgba(0,0,0,.35),inset 0 -3px 6px rgba(0,0,0,.3);
-  display:grid;place-items:center;font-family:var(--serif);font-weight:600;color:#f5d3a0;font-size:1.05rem;letter-spacing:.04em;transition:opacity .4s}
-.env.open .seal{opacity:0}
-.env-to{position:absolute;bottom:14%;left:0;right:0;z-index:2;color:#7a5a24;font-family:var(--serif);font-style:italic;font-size:1.05rem}
-.gate-hint{font-size:.8rem;letter-spacing:.2em;color:var(--muted);text-transform:uppercase;animation:pulse 2s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.35}}
-
-/* ---------- Hero ---------- */
-.hero{padding-top:56px}
-.org{font-size:.78rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:700;max-width:22em}
-.title{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,10vw,4.4rem);line-height:1.05;margin:14px 0 6px}
-.year{font-family:var(--serif);font-weight:600;font-size:clamp(4.6rem,24vw,9rem);line-height:1;letter-spacing:.02em}
-.hdate{margin-top:10px;font-weight:600;letter-spacing:.18em;font-size:.86rem;color:var(--cream);display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:center}
-.hdate i{width:4px;height:4px;border-radius:50%;background:var(--gold)}
-.ornament{width:min(68vw,280px);margin:26px auto 0}
-.scroll-cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:22px;height:36px;border:1.5px solid rgba(232,196,115,.6);border-radius:12px}
-.scroll-cue::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:var(--gold);animation:cue 1.8s ease-in-out infinite}
-@keyframes cue{to{transform:translateY(12px);opacity:0}}
-
-/* Ornament: tree of stars */
-.tree path,.tree circle{fill:none;stroke:url(#g);stroke-width:1.4;stroke-linecap:round}
-.tree .twk{fill:var(--gold);stroke:none;animation:twk 2.4s ease-in-out infinite}
-.tree .twk:nth-of-type(2n){animation-delay:.8s}.tree .twk:nth-of-type(3n){animation-delay:1.5s}
-@keyframes twk{50%{opacity:.2;transform:scale(.6)}}
-.tree .twk{transform-box:fill-box;transform-origin:center}
-
-/* ---------- Message ---------- */
-.msg{max-width:30em;font-family:var(--serif);font-size:clamp(1.25rem,4.6vw,1.55rem);line-height:1.5;color:var(--cream)}
-.msg b{font-weight:600;color:var(--gold)}
-.divider{width:120px;height:1px;margin:28px auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
-
-/* ---------- When ---------- */
-.when{background:linear-gradient(180deg,transparent,rgba(20,27,61,.75) 20%,rgba(20,27,61,.75) 80%,transparent)}
-.cal{display:flex;align-items:center;gap:22px;margin:22px 0 8px}
-.cal .d{font-family:var(--serif);font-size:clamp(6rem,30vw,9rem);line-height:.9;font-weight:600}
-.cal .side{text-align:left;border-left:1px solid rgba(232,196,115,.4);padding-left:20px}
-.cal .m{font-size:1.05rem;font-weight:700;letter-spacing:.06em}
-.cal .y{color:var(--muted);font-size:.9rem}
-.cal .wd{color:var(--gold);font-family:var(--serif);font-style:italic;font-size:1.25rem}
-.time{font-family:var(--serif);font-size:2rem;margin-bottom:30px}
-.time small{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-left:6px}
-.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:min(100%,380px)}
-.cell{border:1px solid rgba(232,196,115,.3);border-radius:14px;padding:14px 4px;background:rgba(11,16,38,.55);backdrop-filter:blur(4px)}
-.cell b{display:block;font-family:var(--serif);font-size:2rem;font-weight:600;line-height:1;color:var(--gold)}
-.cell span{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.cd-done{font-family:var(--serif);font-size:1.4rem;color:var(--gold)}
-.btn{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:14px 26px;border-radius:999px;font:600 .9rem var(--sans);letter-spacing:.04em;text-decoration:none;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s}
-.btn:active{transform:scale(.97)}
-.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.btn-gold{background:linear-gradient(135deg,#f3d891,#c39345);color:#2a1d06;box-shadow:0 8px 24px rgba(232,196,115,.25)}
-.btn-ghost{background:transparent;color:var(--gold);border:1px solid rgba(232,196,115,.55)}
-
-/* ---------- Where ---------- */
-.venue{font-family:var(--serif);font-size:clamp(3rem,15vw,5.4rem);line-height:1;font-weight:600;margin-top:16px}
-.floor{display:inline-flex;align-items:baseline;gap:8px;margin-top:14px;padding:8px 20px;border-radius:999px;border:1px solid rgba(232,196,115,.45);font-weight:600}
-.floor b{font-family:var(--serif);font-size:1.6rem;color:var(--gold)}
-.addr{margin-top:14px;color:var(--muted)}
-.skyline{width:min(86vw,360px);margin-top:30px}
-.skyline .b{fill:#141b3d;stroke:rgba(232,196,115,.5);stroke-width:1}
-.skyline .w{fill:var(--gold);animation:twk 3s ease-in-out infinite}
-.skyline .w:nth-child(3n){animation-delay:1s}.skyline .w:nth-child(4n){animation-delay:2s}
-.skyline .hl{fill:#fff3cf;animation:none;filter:drop-shadow(0 0 4px #f3d891)}
-
-/* ---------- Finale ---------- */
-.finale .wish{font-family:var(--serif);font-size:clamp(2.2rem,9vw,3.6rem);line-height:1.1;margin:14px 0}
-.finale p.sub{color:var(--muted);max-width:26em}
-footer{position:relative;z-index:2;text-align:center;padding:26px 20px 40px;color:var(--muted);font-size:.8rem;letter-spacing:.12em}
-
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-</style>
+<meta property="og:image" content="./assets/og.jpg?v=a5b41d0e83">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg?v=a5b41d0e83">
+<link rel="apple-touch-icon" href="./favicon.svg">
+<link rel="preload" as="image" href="./assets/img/dark.webp?v=a5b41d0e83" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="./assets/fonts/prata-400-cyrillic.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./assets/fonts/prata-400-latin.woff2" crossorigin>
+<link rel="stylesheet" href="./styles.css?v=a5b41d0e83">
 </head>
-<body class="locked">
+<body data-base="." data-slug="elsen-tsag-2027" data-date-iso="2026-12-25T18:00:00+08:00">
 
-<canvas id="snow" aria-hidden="true"></canvas>
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3cf"/><stop offset=".3" stop-color="#e7bd68"/><stop offset=".55" stop-color="#a5752c"/><stop offset=".78" stop-color="#f4d993"/><stop offset="1" stop-color="#c08f3e"/></linearGradient>
+    <symbol id="hg" viewBox="0 0 24 24"><path d="M6 2.8h12M6 21.2h12M7.4 3c0 4.6 4.1 6.2 4.6 9-.5 2.8-4.6 4.4-4.6 9M16.6 3c0 4.6-4.1 6.2-4.6 9 .5 2.8 4.6 4.4 4.6 9"/></symbol>
+    <symbol id="star5" viewBox="-12 -12 24 24"><path d="M0-10.5l3 6.4 7 .8-5.2 4.8 1.4 6.9L0 5.1-6.2 8.4l1.4-6.9L-10 -3.3l7-.8z"/></symbol>
+  </defs>
+</svg>
 
-<div id="gate" role="dialog" aria-label="Урилгыг нээх">
-  <div class="env" id="env" tabindex="0" role="button" aria-label="Дугтуйг нээх">
-    <div class="env-back"></div>
-    <div class="env-front"></div>
-    <div class="env-flap"></div>
-    <div class="seal">ЗТХТ</div>
-    <div class="env-to">Эрхэм хүндэт хамт олонд</div>
-  </div>
-  <p class="gate-hint">Дугтуйг дарж нээнэ үү</p>
-</div>
-
-<main>
-  <section class="hero" id="hero">
-    <p class="org rv">«Зам, Тээврийн хөгжлийн төв» ТӨҮГ</p>
-    <h1 class="title rv">Шинэ жилийн<br>цэнгүүн</h1>
-    <div class="year foil rv">2027</div>
-    <p class="hdate rv"><span>2026.12.25</span><i></i><span>БААСАН</span><i></i><span>18:00</span></p>
-    <svg class="ornament tree rv" viewBox="0 0 280 120" aria-hidden="true">
-      <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#b88a3a"/><stop offset=".5" stop-color="#f3d891"/><stop offset="1" stop-color="#b88a3a"/></linearGradient></defs>
-      <path d="M10 60H110M170 60H270"/>
-      <path d="M140 14l6 13 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z"/>
-      <path d="M140 64c-10 8-22 14-36 18M140 64c10 8 22 14 36 18M140 82c-14 10-30 16-48 20M140 82c14 10 30 16 48 20"/>
-      <circle class="twk" cx="104" cy="82" r="3"/><circle class="twk" cx="176" cy="82" r="3"/>
-      <circle class="twk" cx="92" cy="102" r="3"/><circle class="twk" cx="188" cy="102" r="3"/>
-      <circle class="twk" cx="60" cy="60" r="2.4"/><circle class="twk" cx="220" cy="60" r="2.4"/>
+<div class="ctl" id="ctl">
+  <button type="button" class="ctl-b auto" id="auto-btn" aria-pressed="false" aria-label="Автоматаар үзэх" hidden>
+    <svg class="mini" viewBox="0 0 24 24" aria-hidden="true">
+      <clipPath id="mini-top"><path d="M7.8 3.6h8.4c0 3.6-3.1 5.4-4.2 7.9-1.1-2.5-4.2-4.3-4.2-7.9z"/></clipPath>
+      <clipPath id="mini-bot"><path d="M7.8 20.4h8.4c0-3.6-3.1-5.4-4.2-7.9-1.1 2.5-4.2 4.3-4.2 7.9z"/></clipPath>
+      <g class="mini-rot">
+        <rect class="mini-sand mini-sand-t" clip-path="url(#mini-top)" x="6" y="3" width="12" height="9"/>
+        <rect class="mini-sand mini-sand-b" clip-path="url(#mini-bot)" x="6" y="12" width="12" height="9"/>
+        <line class="mini-stream" x1="12" y1="11.6" x2="12" y2="19"/>
+        <use href="#hg" class="mini-glass"/>
+      </g>
     </svg>
-    <div class="scroll-cue" aria-hidden="true"></div>
+    <span class="auto-tip" id="auto-tip">Автоматаар үзэх</span>
+  </button>
+  <button type="button" class="ctl-b sound" id="music-btn" aria-pressed="false" aria-label="Хөгжим тоглуулах" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="sp" d="M4 9.5h3.2L12 5.6v12.8l-4.8-3.9H4z"/><path class="sw sw1" d="M15.4 9.2a4 4 0 0 1 0 5.6"/><path class="sw sw2" d="M17.8 6.8a7.4 7.4 0 0 1 0 10.4"/><path class="sx" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/></svg>
+  </button>
+</div>
+<audio id="bg-music" preload="none" loop src="./assets/audio/music.mp3?v=a5b41d0e83"></audio>
+
+<canvas class="fx" id="fx" aria-hidden="true"></canvas>
+
+<main class="col" id="top">
+
+  <section class="hero" id="hero" aria-label="Зам, Тээврийн хөгжлийн төв ТӨҮГ — Шинэ жилийн цэнгүүн 2027">
+    <div class="stage" id="stage">
+      <div class="plate" id="plate">
+        <img class="pl pl-dark" src="./assets/img/dark.webp?v=a5b41d0e83" alt="" fetchpriority="high" decoding="async">
+        <img class="pl pl-lit" id="pl-lit" src="./assets/img/hero.webp?v=a5b41d0e83" alt="" decoding="async">
+        <video class="pl pl-film" id="gate-film" muted playsinline preload="auto" src="./assets/film/gate.mp4?v=a5b41d0e83" aria-hidden="true"></video>
+      </div>
+      <canvas class="hfx" id="hfx" aria-hidden="true"></canvas>
+      <div class="stars" id="stars" aria-hidden="true">
+        <img class="star s-a" src="./assets/img/star3.webp?v=a5b41d0e83" alt="" decoding="async">
+        <img class="star s-b" src="./assets/img/star2.webp?v=a5b41d0e83" alt="" decoding="async">
+        <img class="star s-c" src="./assets/img/star5.webp?v=a5b41d0e83" alt="" decoding="async">
+      </div>
+      <header class="h-top" id="h-top">
+        <p class="h-kick">Зам, Тээврийн хөгжлийн төв ТӨҮГ</p>
+        <h1 class="h-title"><span>Шинэ жилийн</span> <span>цэнгүүн</span></h1>
+        <p class="h-date"><span>2026.12.25</span><i aria-hidden="true"></i><span>Баасан</span><i aria-hidden="true"></i><span>18:00</span></p>
+      </header>
+      <p class="h-line" id="h-line"><span>Хуучин оноо үдэж,</span> <span>шинэ оноо угтъя</span></p>
+      <p class="h-hint" id="h-hint" aria-hidden="true"><i></i>Доош гүйлгэнэ үү</p>
+      <button type="button" class="gate-btn" id="gate-btn" aria-label="Урилгыг нээх">
+        <span class="gate-ring" aria-hidden="true"></span>
+        <span class="gate-words" aria-hidden="true">
+          <span class="gate-kick">Шинэ жилийн урилга</span>
+          <span class="gate-call">Хүрээд, гэрлийг асаагаарай</span>
+        </span>
+      </button>
+    </div>
   </section>
 
-  <section class="message">
-    <p class="kick rv">Урилга</p>
-    <div class="divider rv"></div>
-    <p class="msg rv">Хамтдаа туулсан <b>2026</b> оны амжилт бүрийн цаана та бүхний хөдөлмөр, халуун сэтгэл байлаа.</p>
-    <p class="msg rv" style="margin-top:18px">Шинэ оныг хамтдаа угтах <b>Шинэ жилийн цэнгүүнд</b> та бүхнийг хүрэлцэн ирэхийг хүндэтгэн урьж байна.</p>
-    <div class="divider rv"></div>
-    <p class="kick rv" style="color:var(--muted)">Хүндэтгэсэн: Удирдлага</p>
+
+  <section class="when" id="when" aria-labelledby="when-h">
+    <video class="w-film" id="neck-film" muted playsinline loop preload="none" poster="./assets/film/neck-poster.webp?v=a5b41d0e83" data-src="./assets/film/neck.mp4?v=a5b41d0e83" aria-hidden="true"></video>
+    <div class="w-shade" aria-hidden="true"></div>
+    <canvas class="w-dial" id="w-dial" aria-hidden="true"></canvas>
+    <div class="w-in">
+      <p class="kick rv">Хэзээ</p>
+      <h2 class="w-h rv" id="when-h">
+        <span class="w-my">2026 оны 12 дугаар сарын</span>
+        <span class="w-day">25</span>
+        <span class="w-wd">Баасан гараг</span>
+      </h2>
+      <p class="w-time rv"><span class="w-hh">18:00</span> <span>цагаас</span></p>
+    </div>
+    <div class="w-cd rv" id="cd">
+      <p class="w-cd-k" id="cd-k">Үдэшлэг эхлэх хүртэл</p>
+      <div class="w-cells" role="timer" aria-labelledby="cd-k">
+        <div class="cell"><b data-cd="d">--</b><span>өдөр</span></div>
+        <div class="cell"><b data-cd="h">--</b><span>цаг</span></div>
+        <div class="cell"><b data-cd="m">--</b><span>минут</span></div>
+        <div class="cell"><b data-cd="s">--</b><span>секунд</span></div>
+      </div>
+      <p class="w-cd-done" id="cd-done" hidden>Үдэшлэг эхэллээ. Сайхан цагийг өнгөрүүлээрэй!</p>
+      <a class="btn btn-ghost" id="ics" href="./assets/elsen-tsag-2027.ics?v=a5b41d0e83" download="elsen-tsag-2027.ics">
+        <svg class="btn-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.4"/><path d="M3.5 9.5h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>
+        Календарт нэмэх
+      </a>
+    </div>
   </section>
 
-  <section class="when" id="when">
-    <p class="kick rv">Хэзээ</p>
-    <div class="cal rv">
-      <div class="d foil">25</div>
-      <div class="side">
-        <div class="m">12 ДУГААР САР</div>
-        <div class="y">2026 он</div>
-        <div class="wd">Баасан гараг</div>
+  <section class="where" id="where" aria-labelledby="where-h">
+    <div class="wh-view" id="wh-view">
+      <img class="wh-plate" src="./assets/img/window.webp?v=a5b41d0e83" alt="" loading="lazy" decoding="async">
+      <canvas class="wh-fx" id="wh-fx" aria-hidden="true"></canvas>
+    </div>
+    <div class="wh-in">
+      <p class="kick rv">Хаана</p>
+      <h2 class="wh-h rv" id="where-h"><span>Blue Sky</span></h2>
+      <p class="wh-sub rv">зочид буудлын 23 давхар</p>
+      <p class="wh-addr rv">Энхтайвны өргөн чөлөө 17, Сүхбаатар дүүрэг</p>
+      <a class="btn btn-gold rv" href="https://www.google.com/maps/search/?api=1&amp;query=Blue%20Sky%20Hotel%20Ulaanbaatar" target="_blank" rel="noopener noreferrer">
+        <svg class="btn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10" r="2.4"/></svg>
+        Газрын зураг нээх
+      </a>
+    </div>
+  </section>
+
+
+  <section class="rsvp" id="rsvp" aria-labelledby="rsvp-h">
+    <header class="sec-h rv"><p class="kick">Хариу</p><h2 class="title" id="rsvp-h">Ирэх эсэхээ мэдэгдээрэй</h2></header>
+    <p class="lead rv">12 дугаар сарын 25&#8288;-&#8288;ны дотор хариугаа илгээнэ үү.</p>
+    <div class="glass-card rv" id="reply">
+      <form method="post" id="rsvp-form" data-rsvp="v1" novalidate>
+        <label class="field"><span class="q">Таны нэр</span>
+          <input type="text" name="name" maxlength="120" autocomplete="name" placeholder="Овог, нэрээ бичнэ үү"></label>
+        <label class="field"><span class="q">Утасны дугаар</span>
+          <input type="tel" name="phone" maxlength="20" autocomplete="tel" inputmode="tel" placeholder="9911 2233"></label>
+        <fieldset class="field field-ans"><legend class="q">Таны хариу</legend>
+          <label class="radio"><input type="radio" name="attendance" value="yes"><span>Ирнэ</span></label>
+          <label class="radio"><input type="radio" name="attendance" value="no"><span>Ирэх боломжгүй</span></label>
+        </fieldset>
+        <input type="hidden" name="adults" value="1"><input type="hidden" name="children" value="0">
+        <p class="form-err" data-rsvp-err="name" hidden>Нэрээ бичнэ үү</p>
+        <p class="form-err" data-rsvp-err="phone" hidden>Утасны дугаараа бичнэ үү</p>
+        <p class="form-err" data-rsvp-err="answer" hidden>Хариултаа сонгоно уу</p>
+        <p class="form-err" data-rsvp-err="count" hidden>Хариултаа дахин сонгоно уу</p>
+        <p class="form-err" data-rsvp-err="net" hidden>Алдаа гарлаа. Дахин оролдоно уу.</p>
+        <button type="submit" class="btn btn-gold btn-wide"><span>Хариу илгээх</span><svg class="btn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+      </form>
+      <div class="rsvp-done" data-rsvp-done tabindex="-1" role="status" aria-live="polite" hidden>
+        <svg class="done-hg" viewBox="0 0 24 24" aria-hidden="true"><use href="#hg"/></svg>
+        <p class="done-title" data-rsvp-fresh>Баярлалаа! Хариултыг хүлээн авлаа</p>
+        <p class="done-title" data-rsvp-back>Та хариултаа илгээсэн байна</p>
+        <p class="done-note" data-rsvp-updated>Энэ дугаараас өмнө илгээсэн хариултыг шинэчиллээ.</p>
+        <dl class="done-sum">
+          <dt>Нэр</dt><dd data-rsvp-out="name"></dd>
+          <dt>Утас</dt><dd data-rsvp-out="phone"></dd>
+          <dt>Хариу</dt><dd><span data-rsvp-if="yes">Ирнэ</span><span data-rsvp-if="no">Ирэх боломжгүй</span></dd>
+        </dl>
+        <button type="button" class="btn btn-ghost" data-rsvp-edit>Хариултаа өөрчлөх</button>
       </div>
     </div>
-    <p class="time rv">18:00<small>цагаас</small></p>
-    <p class="kick rv" id="cd-k" style="margin-bottom:12px;color:var(--muted)">Цэнгүүн эхлэх хүртэл</p>
-    <div class="cd rv" id="cd" role="timer" aria-labelledby="cd-k">
-      <div class="cell"><b data-u="d">--</b><span>өдөр</span></div>
-      <div class="cell"><b data-u="h">--</b><span>цаг</span></div>
-      <div class="cell"><b data-u="m">--</b><span>минут</span></div>
-      <div class="cell"><b data-u="s">--</b><span>секунд</span></div>
+  </section>
+
+  <section class="wishes" id="wishes" aria-labelledby="wishes-h">
+    <img class="bough" src="./assets/img/bough.webp?v=a5b41d0e83" alt="" width="1200" height="663" loading="lazy" decoding="async">
+    <header class="sec-h rv"><p class="kick">Шинэ оны мэндчилгээ</p><h2 class="title" id="wishes-h">Сэтгэлийн үг</h2></header>
+    <p class="lead rv">Хамт олондоо шинэ оны мэндчилгээ, сэтгэлийн үгээ үлдээгээрэй. Хүсвэл зурагтайгаа.</p>
+    <div class="w-wall rv" id="wishes-carousel">
+      <div class="wishes-stage" id="wishes-stage" aria-live="polite"></div>
+      <div class="wishes-ctl">
+        <button type="button" class="wishes-nav" id="wish-prev" aria-label="Өмнөх" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <div class="wishes-dots" id="wishes-dots" aria-hidden="true"></div>
+        <button type="button" class="wishes-nav" id="wish-next" aria-label="Дараагийн" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
     </div>
-    <p class="cd-done" id="cd-done" hidden>Цэнгүүн эхэллээ — сайхан цагийг өнгөрүүлээрэй!</p>
-    <button class="btn btn-ghost rv" id="ics" type="button">
-      <svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.4"/><path d="M3.5 9.5h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>
-      Календарт нэмэх
+    <button type="button" class="btn btn-gold wish-open rv" id="wish-open">
+      <svg class="btn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4.2L15.6 5.4a2 2 0 012.8 0l.2.2a2 2 0 010 2.8L8.2 18.8z"/><path d="M13.8 7.2l3 3"/></svg>
+      Сэтгэлийн үг үлдээх
     </button>
   </section>
 
-  <section class="where" id="where">
-    <p class="kick rv">Хаана</p>
-    <h2 class="venue foil rv">Blue Sky</h2>
-    <p class="rv" style="font-family:var(--serif);font-size:1.3rem;font-style:italic;margin-top:6px">зочид буудал</p>
-    <div class="floor rv"><b>23</b> давхар</div>
-    <p class="addr rv">Энхтайвны өргөн чөлөө 17, Сүхбаатар дүүрэг, Улаанбаатар</p>
-    <svg class="skyline rv" viewBox="0 0 360 180" aria-hidden="true">
-      <rect class="b" x="20" y="110" width="50" height="70"/>
-      <rect class="b" x="80" y="90" width="44" height="90"/>
-      <path class="b" d="M160 180V40Q180 6 200 40V180z"/>
-      <rect class="b" x="236" y="100" width="48" height="80"/>
-      <rect class="b" x="294" y="124" width="46" height="56"/>
-      <g>
-        <rect class="w" x="30" y="122" width="6" height="6"/><rect class="w" x="52" y="140" width="6" height="6"/>
-        <rect class="w" x="90" y="104" width="6" height="6"/><rect class="w" x="108" y="128" width="6" height="6"/>
-        <rect class="w" x="172" y="70" width="6" height="6"/><rect class="w hl" x="186" y="52" width="8" height="6"/>
-        <rect class="w" x="172" y="100" width="6" height="6"/><rect class="w" x="186" y="124" width="6" height="6"/>
-        <rect class="w" x="246" y="114" width="6" height="6"/><rect class="w" x="266" y="140" width="6" height="6"/>
-        <rect class="w" x="304" y="136" width="6" height="6"/><rect class="w" x="322" y="154" width="6" height="6"/>
-      </g>
-    </svg>
-    <a class="btn btn-gold rv" href="https://www.google.com/maps/search/?api=1&amp;query=Blue%20Sky%20Hotel%20Ulaanbaatar" target="_blank" rel="noopener noreferrer">
-      <svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10" r="2.4"/></svg>
-      Газрын зураг нээх
-    </a>
-  </section>
-
-  <section class="finale">
-    <p class="kick rv">Шинэ оны мэнд</p>
-    <h2 class="wish foil rv">Шинэ оны<br>мэнд хүргэе!</h2>
-    <p class="sub rv">Ирэх 2027 онд та бүхэнд эрүүл энх, аз жаргал, ажил үйлсийн өндөр амжилт хүсье.</p>
+  <section class="finale" id="finale" aria-labelledby="finale-h">
+    <div class="f-stage" id="f-stage">
+      <div class="plate f-plate" id="f-plate">
+        <img class="pl" src="./assets/img/night.webp?v=a5b41d0e83" alt="" loading="lazy" decoding="async">
+      </div>
+      <canvas class="ffx" id="ffx" aria-hidden="true"></canvas>
+      <div class="f-words">
+        <h2 class="f-h" id="finale-h">Шинэ оны мэнд хүргэе!</h2>
+        <p class="f-line">Шинэ он танд аз жаргал, амжилт авчрах болтугай!</p>
+      </div>
+      <div class="f-act">
+        <button type="button" class="btn btn-ghost f-again" id="again">
+          <svg class="btn-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#hg"/></svg>
+          Дахин үзэх
+        </button>
+      </div>
+    </div>
+    <footer class="f-foot">
+      <p class="f-date"><span>2026.12.25</span> · <span>18:00</span> · <span>Blue Sky, 23 давхар</span></p>
+    </footer>
   </section>
 </main>
 
-<footer>2026.12.25 · 18:00 · Blue Sky, 23 давхар</footer>
+<dialog class="wish-dialog" id="wish-dialog" aria-label="Сэтгэлийн үг үлдээх">
+  <form class="dlg-card" id="wish-form" novalidate>
+    <button type="button" class="dlg-close" id="wish-close">Хаах<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <h3 class="dlg-title">Сэтгэлийн үг үлдээх</h3>
+    <p class="dlg-intro">Баярын мэндчилгээ, сэтгэлийн үгээ үлдээгээрэй. Хүсвэл зурагтайгаа.</p>
+    <label class="field"><span class="q">Нэр</span>
+      <input type="text" name="name" required maxlength="80" autocomplete="name"></label>
+    <label class="field"><span class="q">Сэтгэлийн үг</span>
+      <textarea name="message" required maxlength="500" rows="3"></textarea></label>
+    <div class="wish-photo">
+      <input type="file" id="wish-file" accept="image/jpeg,image/png,image/webp" hidden>
+      <button type="button" class="wish-photo-add" id="wish-photo-add">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="13" rx="2.2"/><path d="M8.5 6l1.6-2.2h3.8L15.5 6"/><circle cx="12" cy="12.5" r="3.3"/></svg>
+        <span class="pa-label">Зураг нэмэх</span>
+        <span class="pa-hint">Таны зураг дурсгалын карт дээр гарна</span>
+      </button>
+      <figure class="wish-photo-prev" id="wish-photo-prev" hidden>
+        <img id="wish-photo-img" alt="">
+        <button type="button" class="wish-photo-del" id="wish-photo-del">Зураг устгах</button>
+      </figure>
+    </div>
+    <button type="submit" class="btn btn-gold btn-wide wish-send" id="wish-send">
+      <span class="btn-label">Илгээх</span>
+      <span class="btn-spinner" hidden aria-hidden="true"></span>
+    </button>
+    <p class="form-msg" id="wish-msg" role="status" aria-live="polite"></p>
+  </form>
+  <div class="dlg-card wish-result" id="wish-result" hidden>
+    <button type="button" class="dlg-close" id="wish-result-close">Хаах<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <h3 class="dlg-title">Сэтгэлийн үг бэлэн</h3>
+    <p class="dlg-intro">Дурсгалын картаа хадгалах эсвэл хуваалцаарай</p>
+    <div class="wish-card-mount" id="wish-card-mount"></div>
+    <div class="wish-result-actions">
+      <button type="button" class="btn btn-gold" id="wish-download">
+        <svg class="btn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0l-4-4m4 4l4-4M5 19h14"/></svg>
+        Хадгалах
+      </button>
+      <button type="button" class="btn btn-ghost" id="wish-share" hidden>
+        <svg class="btn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a3 3 0 10-2.83-4M8 13a3 3 0 100-2m8 9a3 3 0 10-.17-1M9.7 11.3l4.6-2.6M9.7 12.7l4.6 2.6"/></svg>
+        Хуваалцах
+      </button>
+    </div>
+  </div>
+</dialog>
 
-<script>
-(() => {
-  const EVENT = new Date('2026-12-25T18:00:00+08:00');
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+<dialog class="wish-viewer" id="wish-viewer" aria-label="Сэтгэлийн үг">
+  <div class="wv-box">
+    <button type="button" class="dlg-close" id="wish-viewer-close">Хаах<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="wv-stage" id="wish-viewer-stage"></div>
+    <div class="wv-ctl">
+      <button type="button" class="wishes-nav" id="wish-viewer-prev" aria-label="Өмнөх"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <span class="wv-count" id="wish-viewer-count"></span>
+      <button type="button" class="wishes-nav" id="wish-viewer-next" aria-label="Дараагийн"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+</dialog>
 
-  // Gate
-  const gate = document.getElementById('gate'), env = document.getElementById('env');
-  const open = () => {
-    if (env.classList.contains('open')) return;
-    env.classList.add('open');
-    setTimeout(() => { gate.classList.add('gone'); document.body.classList.remove('locked'); burst(); }, reduce ? 0 : 1000);
-  };
-  env.addEventListener('click', open);
-  env.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
-
-  // Reveal on scroll
-  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .15 });
-  document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (i % 5) * 0.08 + 's'; io.observe(el); });
-
-  // Countdown
-  const cells = {}; document.querySelectorAll('[data-u]').forEach((b) => cells[b.dataset.u] = b);
-  const pad = (n) => String(n).padStart(2, '0');
-  const tick = () => {
-    let s = Math.floor((EVENT - Date.now()) / 1000);
-    if (s <= 0) { document.getElementById('cd').hidden = true; document.getElementById('cd-k').hidden = true; document.getElementById('cd-done').hidden = false; return false; }
-    cells.d.textContent = Math.floor(s / 86400); s %= 86400;
-    cells.h.textContent = pad(Math.floor(s / 3600)); s %= 3600;
-    cells.m.textContent = pad(Math.floor(s / 60)); cells.s.textContent = pad(s % 60);
-    return true;
-  };
-  if (tick()) { const t = setInterval(() => { if (!tick()) clearInterval(t); }, 1000); }
-
-  // Calendar (.ics)
-  document.getElementById('ics').addEventListener('click', () => {
-    const ics = [
-      'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//ZTHT//Shine jil 2027//MN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
-      'BEGIN:VEVENT', 'UID:ztht-shine-jil-20261225', 'DTSTAMP:20261222T000000Z',
-      'DTSTART:20261225T100000Z', 'DTEND:20261225T160000Z',
-      'SUMMARY:Шинэ жилийн цэнгүүн — Зам, Тээврийн хөгжлийн төв ТӨҮГ',
-      'LOCATION:Blue Sky зочид буудал\\, 23 давхар\\, Энхтайвны өргөн чөлөө 17',
-      'BEGIN:VALARM', 'TRIGGER:-PT3H', 'ACTION:DISPLAY', 'DESCRIPTION:Шинэ жилийн цэнгүүн', 'END:VALARM',
-      'END:VEVENT', 'END:VCALENDAR'
-    ].join('\r\n');
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
-    a.download = 'shine-jiliin-tsenguun.ics';
-    document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-  });
-
-  // Snow + gold sparkles
-  const cv = document.getElementById('snow'), ctx = cv.getContext('2d');
-  let W = 0, H = 0, dpr = 1, flakes = [], sparks = [];
-  const resize = () => {
-    dpr = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight;
-    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const n = Math.round(Math.min(110, W * H / 9000));
-    flakes = Array.from({ length: n }, () => mk(true));
-  };
-  const mk = (any) => ({ x: Math.random() * W, y: any ? Math.random() * H : -10, r: .6 + Math.random() * 2.2, v: .25 + Math.random() * .7, w: Math.random() * 6.28, g: Math.random() < .22 });
-  function burst() {
-    if (reduce) return;
-    for (let i = 0; i < 90; i++) {
-      const a = Math.random() * 6.28, v = 2 + Math.random() * 6;
-      sparks.push({ x: W / 2, y: H * .42, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 2, life: 1, r: 1 + Math.random() * 2.2 });
-    }
-  }
-  const frame = () => {
-    ctx.clearRect(0, 0, W, H);
-    for (const f of flakes) {
-      f.y += f.v; f.w += .012; f.x += Math.sin(f.w) * .35;
-      if (f.y > H + 10) Object.assign(f, mk(false));
-      ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.28);
-      ctx.fillStyle = f.g ? 'rgba(232,196,115,.75)' : 'rgba(255,255,255,.7)'; ctx.fill();
-    }
-    sparks = sparks.filter((p) => p.life > 0);
-    for (const p of sparks) {
-      p.x += p.vx; p.y += p.vy; p.vy += .12; p.vx *= .985; p.life -= .012;
-      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.28);
-      ctx.fillStyle = `rgba(243,216,145,${Math.max(p.life, 0)})`; ctx.fill();
-    }
-    requestAnimationFrame(frame);
-  };
-  addEventListener('resize', resize); resize();
-  if (!reduce) requestAnimationFrame(frame);
-})();
-</script>
-</body>
+<script src="./app.js?v=a5b41d0e83" defer></script>
+<script src="./app-2.js?v=a5b41d0e83" defer></script>
+<script src="./app-3.js?v=a5b41d0e83" defer></script>
+<script src="./app-4.js?v=a5b41d0e83" defer></script>
+<script defer src="./_lib/rsvp-v1.js?v=e3336df287"></script></body>
 </html>
