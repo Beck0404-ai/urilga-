@@ -67,17 +67,16 @@ if (phone.replace(/\D/g, '').length < 8) return err('phone');
 if (!a) return err('answer');
 if (a !== 'no' && (adults == null || children == null)) return err('count');
 var coming = a !== 'no';
-var folded = name + ' · утас ' + phone + (coming ? ' · том ' + adults + (children > 0 ? ' · хүүхэд ' + children : '') : '');
 var r = { name: name, phone: phone, attendance: a, adults: coming ? adults : null, children: coming ? children : null };
 var btn = form.querySelector('[type="submit"]');
 busy = true;
 err('');
 if (btn) btn.disabled = true;
 form.setAttribute('aria-busy', 'true');
-fetch(base + '/api/rsvp', {
+fetch(document.body.dataset.rsvpApi || base + '/api/rsvp', {
 method: 'POST',
 headers: { 'content-type': 'application/json' },
-body: JSON.stringify({ name: folded, attendance: a }),
+body: JSON.stringify({ name: name, phone: phone, attendance: a }),
 })
 .then(function (res) {
 return res.json().catch(function () { return {}; }).then(function (j) {
