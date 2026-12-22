@@ -242,7 +242,7 @@ ctx.fillText('2027', CX, 480);
 ctx.fillStyle = '#f5e9d0'; ctx.font = `400 50px ${DISP}`;
 ctx.fillText('Шинэ жилийн цэнгүүн', CX, 566);
 ctx.fillStyle = 'rgba(245,233,208,.82)'; ctx.font = `600 28px ${UI}`; ls(2);
-ctx.fillText('2026.12.25 · 18:00 · Blue Sky, 23 давхар', CX, 626); ls(0);
+ctx.fillText('2026.12.25 · 17:00 · Blue Sky, 23 давхар', CX, 626); ls(0);
 const BX = 100, BY = 690, BW = W - 2 * BX, BH = 720;
 ctx.save();
 ctx.shadowColor = 'rgba(0,0,0,.5)'; ctx.shadowBlur = 44; ctx.shadowOffsetY = 16;
